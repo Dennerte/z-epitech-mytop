@@ -1,0 +1,18 @@
+.
+├── Makefile - Both
+├── include/
+│   └── my_top.h - Both
+├── src/
+│   ├── main.c - Both
+│   ├── ncurses/ - Person A
+│   │   ├── ncurses_init.c
+│   │   └── ncurses_draw.c
+│   ├── system/ - Person B
+│   │   ├── loadavg.c
+│   │   ├── uptime.c
+│   │   ├── memory.c
+│   │   └── cpu.c
+│   └── process/ - Person A
+│       ├── process_list.c
+│       ├── process_parse.c
+│       └── process_display.c

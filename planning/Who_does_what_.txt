@@ -1,0 +1,59 @@
+Both:
+# - makefile
+# - include/my_top.h
+# - src/main.c
+
+Person A:
+# - src/ncurses/ncurses_init.c
+# - src/ncurses/ncurses_draw.c
+- src/process/process_list.c
+- src/process/process_parse.c
+- src/process/process_display.c
+
+Person B:
+# - src/system/loadavg.c
+- src/system/uptime.c
+- src/system/memory.c
+- src/system/cpu.c
+
+Timeline:
+
+# = done
+
+# 1.
+# A.
+# - Ncurses(src/ncurses/ncurses_init.c, src/ncurses/ncurses_draw.c): 
+# Goals - init ncurses, refresh loop and q for quit.
+# B.
+# - Loadavarage(src/system/loadavg.c):
+# Goals - implement loadavarage.
+
+# 2.
+# A.
+# Golas - read /proc and filter maps that are numbers.
+# - user count(src/system/user_count.c):
+# - Uptime(src/system/uptime.c):
+# - time(src/system/time.c):
+# - tasks(src/system/tasks.c):
+# - update ncurses_draw.c(src/ncurses/ncurses_draw.c):
+# Goals - finish the first two system lines.
+# B.
+# - PID(src/process/process_parse.c):
+# - Process parsing(src/process/process_parse.c):
+# - process display(src/process/process_display.c):
+# Goals - PID, STATE, TIME and COMMAND.
+# - U - flag
+
+3.
+other flags
+
+4.
+A.
+- CPU(src/system/cpu.c):
+Goals - CPU usage over time(delta).
+B.
+- Memory(src/system/memory.c):
+Goals - total/used memory.
+
+5.
+Put evrryting together with ncurses.
